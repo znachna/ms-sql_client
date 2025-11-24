@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+.idea/
+.vscode/
+*.egg-info/
+build/
+dist/
+*.log
+*.tmp
+*.bak
+*.swp

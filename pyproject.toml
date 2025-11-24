@@ -1,0 +1,17 @@
+[project]
+name = "mssql-client"
+version = "0.1.0"
+description = "Мини-библиотека для подключения к MS SQL Server"
+requires-python = ">=3.10"
+
+dependencies = [
+    "SQLAlchemy",
+    "pyodbc",
+    "python-dotenv",
+    "pandas",
+    "openpyxl",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
